@@ -13,3 +13,4 @@ b = 25;
 console.log(a);
 console.log(b);
 console.log(c);
+// Updated for Git version control practical
