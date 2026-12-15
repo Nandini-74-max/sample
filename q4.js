@@ -27,3 +27,5 @@ console.log(arr);
 arr.pop();
 console.log("After removing last element:");
 console.log(arr);
+
+// Work completed in feature4 branch
