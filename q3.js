@@ -21,3 +21,4 @@ console.log("Sorted Array:", fruits);
 
 fruits.reverse();
 console.log("Reversed Array:", fruits);
+// Work completed in feature3 branch
